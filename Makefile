@@ -1,5 +1,5 @@
 OUTPUT_DIR := dist
-CSS := css/variables.css css/style.css
+CSS := css/variables.css css/fonts.css css/style.css
 PANDOC_FLAGS := --standalone --embed-resources --mathjax="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" $(addprefix --css=,$(CSS))
 
 .PHONY: all clean serve

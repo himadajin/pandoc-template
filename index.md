@@ -49,7 +49,7 @@ Paragraph text with **bold**, *italic*, ~~strikethrough~~, and `inline code`.
 ## Task List
 
 - [x] Task completed
-- [ ] Task pending
+  - [ ] Task pending
 - [x] Another completed task
 
 ## Table

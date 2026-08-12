@@ -1,32 +1,48 @@
 :root {
   color-scheme: light;
-  /* Typography */
-  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --paper: #ffffff;
+  --ink: #171717;
+  --muted: #f5f5f5;
+  --border: #ebebeb;
+
+  /* インクの濃度(状態・重要度の差はすべて濃度で作る) */
+  --ink-35: color-mix(in srgb, var(--ink) 35%, transparent);
+  --ink-50: color-mix(in srgb, var(--ink) 50%, transparent);
+  --ink-70: color-mix(in srgb, var(--ink) 70%, transparent);
+
+  --font-sans: "Geist", "Noto Sans JP", system-ui, -apple-system,
+    "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas,
+    monospace;
+
   --font-size-base: 16px;
-  --font-size-sm: 0.875rem;
-  --font-size-h1: 2rem;
-  --font-size-h2: 1.5rem;
-  --font-size-h3: 1.25rem;
-  --font-size-h4: 1.1rem;
-  --font-size-h5: 1rem;
-  --font-size-h6: 0.875rem;
-  --line-height: 1.6;
-  /* Colors */
-  --color-bg: #ffffff;
-  --color-text: #303030;
-  --color-heading: #1f1f1f;
-  --color-link: #1068bf;
-  --color-link-hover: #0a4e96;
-  --color-border: #dde1e7;
-  --color-code-bg: #f0f0f0;
-  --color-code-text: #c0341d;
-  --color-blockquote-border: #dbdbdb;
-  --color-blockquote-text: #737278;
-  --color-table-border: #dde1e7;
-  --color-table-header-bg: #f5f5f5;
-  --color-table-row-alt: #fafafa;
+  --font-size-title: 1.5rem;   /* 24px ページタイトル(天井) */
+  --font-size-h1: 1.25rem;     /* 20px 本文セクション */
+  --font-size-h2: 1.125rem;    /* 18px */
+  --font-size-h3: 1.0625rem;   /* 17px */
+  --font-size-h4: 1rem;        /* 16px h4 以下は本文と同サイズ */
+  --font-size-sm: 0.875rem;    /* 14px 表 */
+  --font-size-code: 0.8125rem; /* 13px コード・脚注 */
+  --font-size-label: 0.6875rem;/* 11px メタラベル(単一スケール) */
+  --line-height: 1.65;
+  --letter-spacing-tight: -0.02em; /* 大きい文字のみ */
+  --letter-spacing-label: 0.1em;   /* メタラベル */
+
+  /* 余白 (役割別 6 段) */
+  --space-1: 0.25rem; /* 4px  同じものの内部(リスト項目間) */
+  --space-2: 0.5rem;  /* 8px  見出しと中身の接続 */
+  --space-3: 1rem;    /* 16px ブロックの区切り(段落・コード面) */
+  --space-4: 1.5rem;  /* 24px 話題の小さな切り替え(h3 の前) */
+  --space-5: 2rem;    /* 32px 話題の大きな切り替え(h2 の前・hr・ページ先頭) */
+  --space-6: 3rem;    /* 48px ページレベルの区切り */
+
   /* Layout */
-  --content-width: 860px;
-  --content-padding: 2rem;
+  --content-width: 768px;
+  --content-padding: 1rem;
+  --list-indent: 1.5rem;    /* 24px リストのぶら下げ幅(マーカー領域) */
+  --checkbox-size: 0.875rem;/* 14px タスクリストのチェックボックス */
+
+  /* インラインコードの角丸 */
+  --radius-inline-code: 4px;
 }
