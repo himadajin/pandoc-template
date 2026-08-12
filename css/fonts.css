@@ -1,0 +1,20 @@
+/*
+ * Geist / Geist Mono(可変フォント、ウェイト 100-900 を各 1 ファイルでカバー)。
+ * ビルド時に pandoc --embed-resources が取得して data URI として埋め込むため、
+ * 出力 HTML は自己完結する。バージョンは再現性のため固定する。
+ * 日本語グリフはシステムフォント(--font-sans のフォールバック)が受け持つ。
+ */
+
+@font-face {
+  font-family: "Geist";
+  src: url("https://cdn.jsdelivr.net/npm/geist@1.7.2/dist/fonts/geist-sans/Geist-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("https://cdn.jsdelivr.net/npm/geist@1.7.2/dist/fonts/geist-mono/GeistMono-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
